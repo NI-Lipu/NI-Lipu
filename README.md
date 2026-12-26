@@ -1,5 +1,5 @@
 <!--- banner --->
-<img src="./Niamul Islam Developer Branding Banner.png" alt="Hello world">
+<img src="./Niamul Islam Developer Branding Banner.png.png" alt="Hello world">
 
 <br/>
 
