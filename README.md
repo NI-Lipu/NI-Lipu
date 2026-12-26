@@ -33,17 +33,9 @@
   <p align="left">
     <a href="https://www.linkedin.com/in/niamul-islam-lipu-b85904396/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="48" width="48" /></a>
     <a href="https://discord.com/users/1257682270517596171" target="blank"><img src="https://skillicons.dev/icons?i=discord" alt="niamuldiscord" height="48" width="48" /></a>
-    <a href="https://www.youtube.com/channel/UCY74Izoy9DmSe-OfYiW1JbQ"
-   target="_blank"
-   rel="noopener noreferrer">
-  <img
-    src="https://www.youtube.com/@NiamulIslamLipu-123"
-    alt="YouTube"
-    height="48"
-    width="48"
-  />
+   <a href="https://www.youtube.com/channel/UCY74Izoy9DmSe-OfYiW1JbQ" target="_blank" rel="noopener noreferrer">
+  <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" height="48" width="48" />
 </a>
-    
   </p>
 </div>
 
