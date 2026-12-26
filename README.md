@@ -23,7 +23,7 @@
 - 🧩 Interested in **Data Structures, Algorithms, Problem Solving, and Software Engineering**.
 - 🌐 Portfolio: [**Visit My Portfolio**](https://niamul-islam-lipu.vercel.app/)
 - 💼 LinkedIn: [**Connect with Me**](https://www.linkedin.com/in/niamul-islam-lipu-b85904396/)
-- 📧 Email: [**Contact Me**](mailto:niamulislam.dev@gmail.com)
+- 📧 Email: [**niamulislam.dev@gmail.com**](mailto:niamulislam.dev@gmail.com)
 <br/>
 
 <!--- socials --->
