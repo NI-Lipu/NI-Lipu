@@ -21,10 +21,9 @@
 - 🎨 **Frontend:** React.js and Next.js.
 - 🌱 Currently focusing on improving my skills in **TypeScript, Backend Development, Database Design, and REST API Development**.
 - 🧩 Interested in **Data Structures, Algorithms, Problem Solving, and Software Engineering**.
-- 📝 Portfolio: **[https://niamul-islam-lipu.vercel.app/](https://niamul-islam-lipu.vercel.app/)**
-- 📝 LinkedIn: **[www.linkedin.com/in/niamul-islam-lipu](www.linkedin.com/in/niamul-islam-lipu)**
-- 📫 Email: **[niamulislam.dev@gmail.com](niamulislam.dev@gmail.com)**
-  
+- 🌐 Portfolio: [**Visit My Portfolio**](https://niamul-islam-lipu.vercel.app/)
+- 💼 LinkedIn: [**Connect with Me**](https://www.linkedin.com/in/niamul-islam-lipu-b85904396/)
+- 📧 Email: [**Contact Me**](mailto:niamulislam.dev@gmail.com)
 <br/>
 
 <!--- socials --->
